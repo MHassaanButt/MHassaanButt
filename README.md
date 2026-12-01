@@ -53,6 +53,17 @@ MLOps & Deployment ▸ ███████████████████
 Data & Cloud       ▸ ████████████████████ Python · C++ · R · SQL · Azure · GCP · Linux
 ```
 
+### `$ git stats --live`
+
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" width="48%">
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most used languages" width="48%">
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" width="48%">
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive time" width="48%">
+</p>
+
 ### `$ nmap -p contact localhost`
 
 ```text
