@@ -80,8 +80,8 @@ hassaan@ml-lab:~$ ./status --now
 
 <div align="center">
 
-![stats](https://github-readme-stats.vercel.app/api?username=MHassaanButt&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117)
-![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MHassaanButt&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117)
+![stats](https://github-stats-extended.vercel.app/api?username=MHassaanButt&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117)
+![langs](https://github-stats-extended.vercel.app/api/top-langs/?username=MHassaanButt&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117)
 
 ```text
 [ connection closed ]  // exit 0
